@@ -22,3 +22,9 @@ Absolute Beginner and High Beginner are grouped under the app’s Beginner filte
 - `public/images/dance-hall.png`: generated specifically for Line Dancer.
 
 Image credits record source provenance; no ownership or affiliation with the pictured venues is implied.
+
+## Added dances
+
+- Cupid Shuffle by Bernard Bryson. [Step sheet](https://www.copperknob.co.uk/stepsheets/425WBRS/cupid-shuffle) and [Dirt Road Dancing lesson](https://www.youtube.com/watch?v=7PSWYaISCFc).
+- Tush Push by Jim Ferrazzano. [Step sheet](https://www.copperknob.co.uk/stepsheets/5XF83H5/tush-push) and [Dirt Road Dancing lesson](https://www.youtube.com/watch?v=1Ypvtyz6L4k).
+- The Git Up by Blanco Brown, Damon D’Amico & Dave Serfling. [Step sheet](https://www.copperknob.co.uk/stepsheets/MHXT48V/the-git-up) and [Blanco Brown’s lesson](https://www.youtube.com/watch?v=76IAnVEwT5Q).

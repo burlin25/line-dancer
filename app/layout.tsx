@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
-  title: "Line Dancer · Find your next floor favorite",
+  title: "Line Dancer",
   description: "Keep your favorite line dances close. Discover a new dance, learn the steps, and build your own dance collection.",
   icons: { icon: "/favicon.svg" },
 };

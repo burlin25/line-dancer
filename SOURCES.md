@@ -62,3 +62,8 @@ Public likes were compared among up to eight step-sheet-linked lessons per dance
 - Champagne Promise. [Step sheet](https://www.copperknob.co.uk/stepsheets/GX42K6H/champagne-promise), [lesson](https://www.youtube.com/watch?v=54i2I9RiGUk) (1,839 likes).
 - Ah Si!. [Step sheet](https://www.copperknob.co.uk/stepsheets/8SXWZ3L/ah-si), [lesson](https://www.youtube.com/watch?v=oxGaIxNBpM4) (180 likes).
 - Footloose. [Step sheet](https://www.copperknob.co.uk/stepsheets/QS7JR2L/footloose), [lesson](https://www.youtube.com/watch?v=tm1zXXjDiuc) (706 likes).
+
+## Requested dances
+
+- 3 Tequila Floor. [Step sheet](https://www.copperknob.co.uk/stepsheets/K3PHTPZ/3-tequila-floor), [Vivian Tu lesson](https://www.youtube.com/watch?v=KImVQIzwdNw) with 572 likes when checked, compared with 377 on the next verified lesson.
+- More. [Step sheet](https://www.copperknob.co.uk/stepsheets/9RWX7VV/more), [Eseon Line Dance tutorial](https://www.youtube.com/watch?v=c1XAWKExABk) with 17 likes when checked. Its description confirms the choreography credits and remix. A 40-like tutorial did not identify the choreographers in its description.

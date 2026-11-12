@@ -51,3 +51,14 @@ Four existing lessons were replaced after matching the choreography and comparin
 - Watermelon Crawl. [Dirt Road Dancing](https://www.youtube.com/watch?v=0W9I8QoWQHs) had 1,905 likes, compared with 61 on the previous lesson.
 - American Kids. [LineDanceDallas5](https://www.youtube.com/watch?v=NawsI5zfNw4) had 1,448 likes, compared with 1 on the previous lesson.
 - Cupid Shuffle. [Cupid’s instructional video](https://www.youtube.com/watch?v=iJQKBk4oDr4) had 3,995 likes, compared with 2,913 on Howcast and 1,539 on the previous lesson.
+
+## Additional catalog entries
+
+Public likes were compared among up to eight step-sheet-linked lessons per dance. Choreography matches took priority. Like totals are snapshots.
+
+- Chill Factor. [Step sheet](https://www.copperknob.co.uk/stepsheets/Z72W2JN/chill-factor), [lesson](https://www.youtube.com/watch?v=jx8B1FOjhgE) (909 likes).
+- The Wolf. [Step sheet](https://www.copperknob.co.uk/stepsheets/N4YZ3KN/the-wolf), [lesson](https://www.youtube.com/watch?v=_KSsj1aAR20) (public like count unavailable).
+- Country Girl Shake. [Step sheet](https://www.copperknob.co.uk/stepsheets/RQ78MFX/country-girl-shake), [lesson](https://www.youtube.com/watch?v=wwg_O0nu2kc) (605 likes).
+- Champagne Promise. [Step sheet](https://www.copperknob.co.uk/stepsheets/GX42K6H/champagne-promise), [lesson](https://www.youtube.com/watch?v=54i2I9RiGUk) (1,839 likes).
+- Ah Si!. [Step sheet](https://www.copperknob.co.uk/stepsheets/8SXWZ3L/ah-si), [lesson](https://www.youtube.com/watch?v=oxGaIxNBpM4) (180 likes).
+- Footloose. [Step sheet](https://www.copperknob.co.uk/stepsheets/QS7JR2L/footloose), [lesson](https://www.youtube.com/watch?v=tm1zXXjDiuc) (706 likes).

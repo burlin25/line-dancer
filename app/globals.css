@@ -24,3 +24,15 @@
   .tip-banner button { margin-left: 0; }
   .search-field input { font-size: 16px; }
 }
+
+.catalog-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  color: #5d6156;
+}
+.catalog-pagination p {
+  font-size: 13px;
+}

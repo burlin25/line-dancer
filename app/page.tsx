@@ -7,6 +7,17 @@ import { dances, type Dance } from "@/lib/dances";
 type Status = "Want to learn" | "Learning" | "I know it";
 type Progress = { status: Status; rating?: number; notes?: string };
 type Collection = Record<string, Progress>;
+const PAGE_SIZE = 12;
+
+function searchText(value: string) {
+  return value.normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
 const STORAGE_KEY = "line-dancer-collection-v1";
 const statuses: Status[] = ["Want to learn", "Learning", "I know it"];
 const ratingLabels = ["Easy breezy", "Getting comfortable", "A little tricky", "A good challenge", "Lots of practice"];
@@ -19,6 +30,7 @@ export default function Home() {
   const [page, setPage] = useState<"discover" | "collection">("discover");
   const [collection, setCollection] = useState<Collection>({});
   const [ready, setReady] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [query, setQuery] = useState("");
   const [level, setLevel] = useState("All levels");
   const [statusFilter, setStatusFilter] = useState("All dances");
@@ -48,6 +60,10 @@ export default function Home() {
   useEffect(() => { if (ready) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(collection)); } catch { setStorageError(true); } } }, [collection, ready]);
   useEffect(() => { if (!toast) return; const timer = setTimeout(() => setToast(""), 3200); return () => clearTimeout(timer); }, [toast]);
 
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [page, query, level, statusFilter, sort]);
+
   function navigate(next: "discover" | "collection") { setPage(next); setQuery(""); setLevel("All levels"); setStatusFilter("All dances"); window.scrollTo({top: 0, behavior: "smooth"}); }
   function update(id: string, patch: Partial<Progress>) { setCollection(prev => ({ ...prev, [id]: { ...(prev[id] || { status: "Want to learn" as Status }), ...patch } })); }
   function toggleSave(dance: Dance) {
@@ -55,7 +71,18 @@ export default function Home() {
     else { update(dance.id, { status: "Want to learn" }); setToast(`${dance.name} added to My dances`); }
   }
 
-  let filtered = dances.filter(d => (page === "discover" || collection[d.id]) && (level === "All levels" || d.level === level) && (page === "discover" || statusFilter === "All dances" || collection[d.id]?.status === statusFilter) && `${d.name} ${d.artist} ${d.song} ${d.choreographer}`.toLowerCase().includes(query.toLowerCase()));
+  const searchTerms = searchText(query).split(" ").filter(Boolean);
+  let filtered = dances.filter(dance => {
+    if (page === "collection" && !collection[dance.id]) return false;
+    if (level !== "All levels" && dance.level !== level) return false;
+    if (page === "collection" && statusFilter !== "All dances" &&
+      collection[dance.id]?.status !== statusFilter) return false;
+
+    const searchable = searchText([
+      dance.name, dance.artist, dance.song, dance.choreographer, ...dance.tags,
+    ].join(" "));
+    return searchTerms.every(term => searchable.includes(term));
+  });
   if (sort === "Name A–Z") filtered = [...filtered].sort((a,b) => a.name.localeCompare(b.name));
   if (sort === "Easiest first") filtered = [...filtered].sort((a,b) => ["Beginner","Improver","Intermediate"].indexOf(a.level) - ["Beginner","Improver","Intermediate"].indexOf(b.level));
   const savedCount = Object.keys(collection).length;
@@ -76,8 +103,17 @@ export default function Home() {
         <div className="section-heading">{page === "discover" ? <h1>Discover dances</h1> : <h2>Your collection</h2>}<label className="sort-control"><span className="sr-only">Sort dances</span><select value={sort} onChange={e => setSort(e.target.value)}><option>Featured</option><option>Name A–Z</option><option>Easiest first</option></select><ChevronDown size={14}/></label></div>
         <div className="filter-bar"><label className="search-field"><Search size={19}/><input placeholder="Search dances, songs, artists…" aria-label="Search dances, songs, artists" value={query} onChange={e=>setQuery(e.target.value)}/>{query && <button aria-label="Clear search" onClick={()=>setQuery("")}><X size={16}/></button>}</label><div className="level-filters" aria-label="Filter by difficulty">{["All levels","Beginner","Improver","Intermediate"].map(l=><button aria-pressed={level===l} key={l} className={level===l?"selected":""} onClick={()=>setLevel(l)}>{l}</button>)}</div></div>
         {page === "collection" && savedCount > 0 && <div className="status-filters">{["All dances",...statuses].map(s=><button className={statusFilter===s?"selected":""} key={s} onClick={()=>setStatusFilter(s)}>{s}<span>{s==="All dances"?savedCount:Object.values(collection).filter(p=>p.status===s).length}</span></button>)}</div>}
-        {filtered.length > 0 ? <div className="dance-grid">{filtered.map((dance, index) => <DanceCard key={dance.id} dance={dance} index={dances.indexOf(dance)} progress={collection[dance.id]} onOpen={()=>setSelected(dance)} onSave={()=>toggleSave(dance)}/>)}</div> : <div className="empty-state"><span className="empty-icon">{savedCount===0 && page==="collection" ? <Boot/> : <Search size={30}/>}</span><h3>{savedCount===0 && page==="collection" ? "No saved dances yet" : "No matches"}</h3><p>{savedCount===0 && page==="collection" ? "Tap the bookmark on a dance to save it here." : "Try a different search or level."}</p><button className="primary-button" onClick={()=>{if(savedCount===0&&page==="collection") navigate("discover");else{setQuery("");setLevel("All levels");setStatusFilter("All dances");}}}>{savedCount===0&&page==="collection"?"Discover dances":"Clear filters"}<ArrowRight size={16}/></button></div>}
-        {filtered.length > 0 && <div className="results-note"><span>{filtered.length} {filtered.length===1?"dance":"dances"}</span></div>}
+        {filtered.length > 0 ? <div className="dance-grid">{filtered.slice(0, visibleCount).map((dance) => <DanceCard key={dance.id} dance={dance} index={dances.indexOf(dance)} progress={collection[dance.id]} onOpen={()=>setSelected(dance)} onSave={()=>toggleSave(dance)}/>)}</div> : <div className="empty-state"><span className="empty-icon">{savedCount===0 && page==="collection" ? <Boot/> : <Search size={30}/>}</span><h3>{savedCount===0 && page==="collection" ? "No saved dances yet" : "No matches"}</h3><p>{savedCount===0 && page==="collection" ? "Tap the bookmark on a dance to save it here." : "Try a different search or level."}</p><button className="primary-button" onClick={()=>{if(savedCount===0&&page==="collection") navigate("discover");else{setQuery("");setLevel("All levels");setStatusFilter("All dances");}}}>{savedCount===0&&page==="collection"?"Discover dances":"Clear filters"}<ArrowRight size={16}/></button></div>}
+        {filtered.length > 0 && (
+          <div className="catalog-pagination">
+            <p role="status">Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} {filtered.length === 1 ? "dance" : "dances"}</p>
+            {visibleCount < filtered.length && (
+              <button className="secondary-button" onClick={() => setVisibleCount(count => count + PAGE_SIZE)}>
+                Show more dances
+              </button>
+            )}
+          </div>
+        )}
       </section>
       <section className="tip-banner">
         <div><h3>Step glossary</h3><p>Look up terms like grapevine and sailor step.</p></div>

@@ -28,3 +28,26 @@ Image credits record source provenance; no ownership or affiliation with the pic
 - Cupid Shuffle by Bernard Bryson. [Step sheet](https://www.copperknob.co.uk/stepsheets/425WBRS/cupid-shuffle) and [Dirt Road Dancing lesson](https://www.youtube.com/watch?v=7PSWYaISCFc).
 - Tush Push by Jim Ferrazzano. [Step sheet](https://www.copperknob.co.uk/stepsheets/5XF83H5/tush-push) and [Dirt Road Dancing lesson](https://www.youtube.com/watch?v=1Ypvtyz6L4k).
 - The Git Up by Blanco Brown, Damon D’Amico & Dave Serfling. [Step sheet](https://www.copperknob.co.uk/stepsheets/MHXT48V/the-git-up) and [Blanco Brown’s lesson](https://www.youtube.com/watch?v=76IAnVEwT5Q).
+
+## November 12, 2026 catalog update
+
+Like counts are snapshots from YouTube watch pages. For each new dance, up to eight lessons linked by its step sheet were reviewed. Selection used public like counts for embeddable lessons whose descriptions confirmed the same version. More-liked videos without a confirmed match were excluded. This is a sample of available lessons.
+
+
+- That Honky Tonk Highway. [Step sheet](https://www.copperknob.co.uk/stepsheets/CB8VKHC/that-honky-tonk-highway), [lesson](https://www.youtube.com/watch?v=QZdkJnzUU3s) with 55 likes at review.
+- Choosin’ Texas. [Step sheet](https://www.copperknob.co.uk/stepsheets/LRV9X25/choosin-texas), [lesson](https://www.youtube.com/watch?v=dZ9ytAcP8bY) with 2,314 likes at review.
+- Miles On It. [Step sheet](https://www.copperknob.co.uk/stepsheets/92N3YBX/miles-on-it), [lesson](https://www.youtube.com/watch?v=9KKkbDN4i-s) with 81 likes at review.
+- Heel, Toe, Rodeo. [Step sheet](https://www.copperknob.co.uk/stepsheets/DKK9HY6/heel-toe-rodeo), [lesson](https://www.youtube.com/watch?v=GlX5aX-sqfM) with 136 likes at review.
+- Honky Tonk Way. [Step sheet](https://www.copperknob.co.uk/stepsheets/CYGPG5B/honky-tonk-way), [lesson](https://www.youtube.com/watch?v=h0_sQ-O4hts) with 502 likes at review.
+- Boots on the Ground (With Clacker Fan). [Step sheet](https://www.copperknob.co.uk/stepsheets/4GPM8ZG/boots-on-the-ground-with-clacker-fan), [lesson](https://www.youtube.com/watch?v=VbZu4TcaOkw) with 40 likes at review.
+- Electric Slide. [Step sheet](https://www.copperknob.co.uk/stepsheets/XCZW7BV/electric-slide), [lesson](https://www.youtube.com/watch?v=vY_v-BXT4Cw) with 11 likes at review.
+- Wobble. [Step sheet](https://www.copperknob.co.uk/stepsheets/Z45QD6N/wobble), [lesson](https://www.youtube.com/watch?v=LRIIRyjm2aM) with 79 likes at review.
+- Mamma Maria. [Step sheet](https://www.copperknob.co.uk/stepsheets/X7JG6DH/mamma-maria), [lesson](https://www.youtube.com/watch?v=SIKewyuj6DU) with 15 likes at review.
+- Lonely Drum. [Step sheet](https://www.copperknob.co.uk/stepsheets/5J6K2GP/lonely-drum), [lesson](https://www.youtube.com/watch?v=VhzTAeHoH18) with 5,976 likes at review.
+
+Four existing lessons were replaced after matching the choreography and comparing likes.
+
+- Boot Scootin’ Boogie. [Dirt Road Dancing](https://www.youtube.com/watch?v=bfqaT0hnZdA) had 9,652 likes, compared with 1,294 on the previous lesson and 376 on another Bill Bader teach.
+- Watermelon Crawl. [Dirt Road Dancing](https://www.youtube.com/watch?v=0W9I8QoWQHs) had 1,905 likes, compared with 61 on the previous lesson.
+- American Kids. [LineDanceDallas5](https://www.youtube.com/watch?v=NawsI5zfNw4) had 1,448 likes, compared with 1 on the previous lesson.
+- Cupid Shuffle. [Cupid’s instructional video](https://www.youtube.com/watch?v=iJQKBk4oDr4) had 3,995 likes, compared with 2,913 on Howcast and 1,539 on the previous lesson.

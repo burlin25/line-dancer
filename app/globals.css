@@ -72,3 +72,26 @@
   font-size: 16px;
 }
 .request-dialog [role="status"]:empty { display: none; }
+
+.card-known {
+  position: absolute;
+  right: 11px;
+  bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid #fff8;
+  border-radius: 8px;
+  background: #292c27e8;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.card-known[aria-pressed="true"] {
+  border-color: #c6d9bd;
+  background: #deebd7;
+  color: #283f22;
+}

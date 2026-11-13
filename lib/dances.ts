@@ -40,7 +40,7 @@ export const dances: Dance[] = [
     videoLabel: 'Step-by-step lesson · Dirt Road Dancing',
     tags: ['Rumba box', 'Grapevine', 'Step touch', 'Hip bumps'],
     color: '#c66e49',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/ZwxZKYeJ570.jpg',
     notes: '32-count intro. Includes a four-count step-touch tag after wall 10; see the choreographer’s sheet for the full sequence.',
   },
   {
@@ -59,7 +59,7 @@ export const dances: Dance[] = [
     videoLabel: 'Step-by-step lesson · Dirt Road Dancing',
     tags: ['Grapevine', 'Heel swivels', 'Ball change', 'Scuff'],
     color: '#5b776f',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/bfqaT0hnZdA.jpg',
     notes: 'Bill Bader’s original choreography, also known as Vancouver Boogie. Other dances share this name; use this lesson and sheet together.',
   },
   {
@@ -78,7 +78,7 @@ export const dances: Dance[] = [
     videoLabel: 'Step-by-step & back view · Beginner Dance Tutorials',
     tags: ['Grapevine', 'Hitch', 'Heel taps', 'Stomp'],
     color: '#9c7151',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/av13Vxce8Qw.jpg',
     notes: 'Published level: Absolute Beginner. Includes quarter turns, hops, and heel slaps. Local styling may vary.',
   },
   {
@@ -97,7 +97,7 @@ export const dances: Dance[] = [
     videoLabel: 'Dance & teach in English · LineDanceDallas5',
     tags: ['Samba step', 'Kick ball change', 'Coaster step', 'Jazz box'],
     color: '#b48249',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/OArFg3Uprds.jpg',
     notes: '24-count intro. On wall 2, dance the first 16 counts, add a four-count jazz-box tag, then restart. Follow the full sheet for timing.',
   },
   {
@@ -116,7 +116,7 @@ export const dances: Dance[] = [
     videoLabel: 'Step-by-step lesson · Dirt Road Dancing',
     tags: ['Charleston', 'Grapevine', 'Slide', 'Pivot turn'],
     color: '#8f7655',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/0W9I8QoWQHs.jpg',
     notes: 'A 40-count sequence with toe-heel triples, Charleston kicks, slides, knee bends, and two half turns. See the sheet for exact counts.',
   },
   {
@@ -135,7 +135,7 @@ export const dances: Dance[] = [
     videoLabel: 'Dance & teach · LineDanceDallas5',
     tags: ['Heel taps', 'Monterey turn', 'Jazz box', 'Grapevine'],
     color: '#547477',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/NawsI5zfNw4.jpg',
     notes: 'Published level: High Beginner. Start on the lyrics. Restart after count 16 on wall 6. The choreographer’s full sheet is linked in its original format.',
   },
   {
@@ -154,7 +154,7 @@ export const dances: Dance[] = [
     videoLabel: 'Dance & teach in English · LineDanceDallas3',
     tags: ['Toe struts', 'Weave', 'Spiral turn', 'Mambo step'],
     color: '#796b82',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/vMPtLGA0Ch8.jpg',
     notes: '32-count intro, approximately 14 seconds. No tags or restarts. This is the Metelnicks’ 64-count choreography, distinct from Gives Me Shivers.',
   },
   {
@@ -173,7 +173,7 @@ export const dances: Dance[] = [
     videoLabel: 'Official dance instruction · Alan Jackson',
     tags: ['Toe struts', 'Grapevine', 'Shuffle', 'Shimmy'],
     color: '#bc7956',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/rs5f8CYyLBo.jpg',
     notes: 'Jenny Cain’s 48-count choreography as used for Alan Jackson’s Good Time. Includes turning vines, knee lifts, shuffle steps, and shimmies.',
   },
   {
@@ -192,7 +192,7 @@ export const dances: Dance[] = [
     videoLabel: 'Cupid’s instructional video · TheArchitects',
     tags: ['Side steps', 'Heel touches', 'Quarter turn'],
     color: '#a46556',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/iJQKBk4oDr4.jpg',
     notes: 'Published level: Absolute Beginner. Some teachers use small kicks in place of heel touches.',
   },
   {
@@ -211,7 +211,7 @@ export const dances: Dance[] = [
     videoLabel: 'Step-by-step lesson · Dirt Road Dancing',
     tags: ['Heel taps', 'Hip bumps', 'Shuffles', 'Pivot turns'],
     color: '#9a7557',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/1Ypvtyz6L4k.jpg',
     notes: 'Practice the heel-tap switches slowly before putting them to music.',
   },
   {
@@ -230,7 +230,7 @@ export const dances: Dance[] = [
     videoLabel: 'Official tutorial · Blanco Brown',
     tags: ['Charleston', 'Weave', 'Heel grind', 'Turns'],
     color: '#747e5e',
-    image: '/images/dance-hall.png',
+    image: '/images/lessons/76IAnVEwT5Q.jpg',
     notes: 'Published level: High Beginner Phrased. The sheet breaks down the sections and their order.',
   },
   {
@@ -249,7 +249,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Vern Gauthier",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/QZdkJnzUU3s.jpg",
   },
   {
     id: "choosin-texas",
@@ -267,7 +267,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · LineDanceDallas5",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/dZ9ytAcP8bY.jpg",
   },
   {
     id: "miles-on-it",
@@ -285,7 +285,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Linedancequeen",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/9KKkbDN4i-s.jpg",
   },
   {
     id: "heel-toe-rodeo",
@@ -303,7 +303,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Stéphane Beauchamp",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/GlX5aX-sqfM.jpg",
   },
   {
     id: "honky-tonk-way",
@@ -321,7 +321,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · The Legends Dance",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/h0_sQ-O4hts.jpg",
   },
   {
     id: "boots-on-the-ground-with-clacker-fan",
@@ -339,7 +339,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Boots & Beats Line Dancing LLC",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/VbZu4TcaOkw.jpg",
   },
   {
     id: "electric-slide",
@@ -357,7 +357,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Winnie Ho",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/vY_v-BXT4Cw.jpg",
   },
   {
     id: "wobble",
@@ -375,7 +375,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · BootScootin",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/LRIIRyjm2aM.jpg",
   },
   {
     id: "mamma-maria",
@@ -393,7 +393,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · Cindy Ng",
     tags: ["Charleston"],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/SIKewyuj6DU.jpg",
   },
   {
     id: "lonely-drum",
@@ -411,7 +411,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson · LineDanceDallas5",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/VhzTAeHoH18.jpg",
   },
   {
     id: "chill-factor",
@@ -429,7 +429,7 @@ export const dances: Dance[] = [
     videoLabel: "Tutorial and demo · Candy Sherwin",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/jx8B1FOjhgE.jpg",
   },
   {
     id: "the-wolf",
@@ -447,7 +447,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach in English and Chinese · Yvonne Yeh Line Dance 1",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/_KSsj1aAR20.jpg",
   },
   {
     id: "country-girl-shake",
@@ -465,7 +465,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach in French · eric lecardonnel",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/wwg_O0nu2kc.jpg",
   },
   {
     id: "champagne-promise",
@@ -483,7 +483,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach · LineDanceDallas5",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/54i2I9RiGUk.jpg",
   },
   {
     id: "ah-si",
@@ -501,7 +501,7 @@ export const dances: Dance[] = [
     videoLabel: "Demo and walkthrough · Kay Jeong",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/oxGaIxNBpM4.jpg",
   },
   {
     id: "footloose",
@@ -519,7 +519,7 @@ export const dances: Dance[] = [
     videoLabel: "Lesson in French · Lilly WEST (Country Dance Tour)",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/tm1zXXjDiuc.jpg",
   },
   {
     id: "3-tequila-floor",
@@ -537,7 +537,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach · Vivian Tu Line Dance 1",
     tags: ["Heel grind", "Sailor step", "Coaster step"],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/KImVQIzwdNw.jpg",
   },
   {
     id: "more-usher",
@@ -555,7 +555,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance tutorial · Eseon Line Dance",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/c1XAWKExABk.jpg",
   },
   {
     id: "fireball",
@@ -573,7 +573,7 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach · LineDanceDallas4",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/gkNFdzSwXBg.jpg",
   },
   {
     id: "a-little-bit-lit",
@@ -591,6 +591,6 @@ export const dances: Dance[] = [
     videoLabel: "Dance & teach · LineDanceDallas5",
     tags: [],
     color: "#9a7557",
-    image: "/images/dance-hall.png",
+    image: "/images/lessons/mOJNH_8ojHY.jpg",
   },
 ];

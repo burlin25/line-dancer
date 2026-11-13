@@ -74,3 +74,7 @@ Public likes were compared among up to eight step-sheet-linked lessons per dance
 - A Little Bit Lit. [Rob Fowler step sheet](https://www.copperknob.co.uk/stepsheets/D783VS7/a-little-bit-lit) and [LineDanceDallas5 lesson](https://www.youtube.com/watch?v=mOJNH_8ojHY). The selected lesson had 346 public likes, the highest visible count among eight reviewed sheet-linked teaching videos.
 
 Both PDFs returned valid PDF files. Likes are snapshots from the reviewed YouTube pages.
+
+## Catalog artwork
+
+Dance cards and tutorial covers use the preview image from each linked YouTube lesson. The corresponding lesson creator is credited in the tutorial tab.

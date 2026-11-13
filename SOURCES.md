@@ -67,3 +67,10 @@ Public likes were compared among up to eight step-sheet-linked lessons per dance
 
 - 3 Tequila Floor. [Step sheet](https://www.copperknob.co.uk/stepsheets/K3PHTPZ/3-tequila-floor), [Vivian Tu lesson](https://www.youtube.com/watch?v=KImVQIzwdNw) with 572 likes when checked, compared with 377 on the next verified lesson.
 - More. [Step sheet](https://www.copperknob.co.uk/stepsheets/9RWX7VV/more), [Eseon Line Dance tutorial](https://www.youtube.com/watch?v=c1XAWKExABk) with 17 likes when checked. Its description confirms the choreography credits and remix. A 40-like tutorial did not identify the choreographers in its description.
+
+## November 13 catalog additions
+
+- Fireball. [Kate Sala step sheet](https://www.copperknob.co.uk/stepsheets/2HGD96R/fireball) and [LineDanceDallas4 lesson](https://www.youtube.com/watch?v=gkNFdzSwXBg). The selected lesson had 320 public likes, versus 202 for the other candidate with a visible count. One lesson had no public count.
+- A Little Bit Lit. [Rob Fowler step sheet](https://www.copperknob.co.uk/stepsheets/D783VS7/a-little-bit-lit) and [LineDanceDallas5 lesson](https://www.youtube.com/watch?v=mOJNH_8ojHY). The selected lesson had 346 public likes, the highest visible count among eight reviewed sheet-linked teaching videos.
+
+Both PDFs returned valid PDF files. Likes are snapshots from the reviewed YouTube pages.

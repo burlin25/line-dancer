@@ -6,7 +6,7 @@
 
 ## What it does
 
-- Discover 29 curated dances, from Copperhead Road to Texas Hold ’Em.
+- Discover 31 curated dances, from Copperhead Road to Texas Hold ’Em.
 - Search by dance, song, artist, or choreographer; filter by difficulty and sort your results.
 - Save dances to your collection and mark them **Want to learn**, **Learning**, or **I know it**.
 - Watch a tutorial in each dance’s lesson tab or open it on YouTube.

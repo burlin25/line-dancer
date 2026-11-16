@@ -78,3 +78,10 @@ Both PDFs returned valid PDF files. Likes are snapshots from the reviewed YouTub
 ## Catalog artwork
 
 Dance cards and tutorial covers use the preview image from each linked YouTube lesson. The corresponding lesson creator is credited in the tutorial tab.
+
+## November 16 catalog additions
+
+- Come Dance With Me. [Step sheet](https://www.copperknob.co.uk/stepsheets/9VFPSH2/come-dance-with-me) and [Pony Line Dance lesson](https://www.youtube.com/watch?v=8uFEWqgtGZg). The sheet had 563 votes when reviewed. The lesson had 58 visible likes, the highest among eight reviewed sheet-linked lessons.
+- Jerusalema. [Step sheet](https://www.copperknob.co.uk/stepsheets/TN9Y9GB/jerusalema) and [Penny Tan lesson](https://www.youtube.com/watch?v=iPhhHTiXMu4). Reviewed eight sheet-linked videos. Videos with visible counts did not explicitly identify the choreography; the selected 64-count walkthrough credits the matching version and has no visible like count.
+
+Both printable PDFs were verified.

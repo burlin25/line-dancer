@@ -85,3 +85,7 @@ Dance cards and tutorial covers use the preview image from each linked YouTube l
 - Jerusalema. [Step sheet](https://www.copperknob.co.uk/stepsheets/TN9Y9GB/jerusalema) and [Penny Tan lesson](https://www.youtube.com/watch?v=iPhhHTiXMu4). Reviewed eight sheet-linked videos. Videos with visible counts did not explicitly identify the choreography; the selected 64-count walkthrough credits the matching version and has no visible like count.
 
 Both printable PDFs were verified.
+
+## November 17 catalog addition
+
+- Canadian Stomp. [Printable 40-count sheet](https://www.copperknob.co.uk/stepsheets/4KDWBN5/canadian-stomp/download/pdf) and [matching tutorial](https://www.youtube.com/watch?v=fegYpjnCmsk), with 41 likes in the reviewed snapshot. A 397-like demo and teach was found, but its match to the 40-count choreography could not be confirmed. [Community favorites listing](https://www.copperknob.co.uk/lists/GGG6533/flatbed-line-dancers-favorite-dances).

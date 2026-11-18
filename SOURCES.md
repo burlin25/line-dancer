@@ -89,3 +89,9 @@ Both printable PDFs were verified.
 ## November 17 catalog addition
 
 - Canadian Stomp. [Printable 40-count sheet](https://www.copperknob.co.uk/stepsheets/4KDWBN5/canadian-stomp/download/pdf) and [matching tutorial](https://www.youtube.com/watch?v=fegYpjnCmsk), with 41 likes in the reviewed snapshot. A 397-like demo and teach was found, but its match to the 40-count choreography could not be confirmed. [Community favorites listing](https://www.copperknob.co.uk/lists/GGG6533/flatbed-line-dancers-favorite-dances).
+
+## November 18 catalog addition
+
+- Senorita La-La-La by Julia Wetzel. [Step sheet and printable PDF](https://www.copperknob.co.uk/stepsheets/F3M4D7T/senorita-la-la-la/download/pdf). High Beginner, 32 counts, 4 walls, Señorita by Shawn Mendes & Camila Cabello.
+- [Selected LineDanceDallas5 teaching video](https://www.youtube.com/watch?v=JGE0k1jWMIg) had 6,100 likes in the retrieved snapshot, compared with 667 for [Dancezing](https://www.youtube.com/watch?v=aGZcgVjvEDk). Both explicitly credit Julia Wetzel. Counts are indexed snapshots, not live totals.
+- [Popularity evidence](https://www.countrydancingtonight.com/julia-wetzel-line-dance-choreographer-shares-her-favorite-line-dances/) reports its 2019 Improver Dance of the Year award.

@@ -95,3 +95,7 @@ Both printable PDFs were verified.
 - Senorita La-La-La by Julia Wetzel. [Step sheet and printable PDF](https://www.copperknob.co.uk/stepsheets/F3M4D7T/senorita-la-la-la/download/pdf). High Beginner, 32 counts, 4 walls, Señorita by Shawn Mendes & Camila Cabello.
 - [Selected LineDanceDallas5 teaching video](https://www.youtube.com/watch?v=JGE0k1jWMIg) had 6,100 likes in the retrieved snapshot, compared with 667 for [Dancezing](https://www.youtube.com/watch?v=aGZcgVjvEDk). Both explicitly credit Julia Wetzel. Counts are indexed snapshots, not live totals.
 - [Popularity evidence](https://www.countrydancingtonight.com/julia-wetzel-line-dance-choreographer-shares-her-favorite-line-dances/) reports its 2019 Improver Dance of the Year award.
+
+## November 22 addition
+
+Damn!!!!! by Rob Fowler, 48 counts, 4 walls, Improver, to Damn! (feat. Dave Mustaine) by Brett Kissel. [Sheet and PDF](https://www.copperknob.co.uk/stepsheets/9S5Y4DC/damn/download/pdf). [Selected lesson](https://www.youtube.com/watch?v=rqsxETRAY-A) had 716 visible likes in the November 20 check, versus 22 and 18 on matching alternatives. All three reported embeddable playback. [Club program](https://tv-albig.de/wp-content/uploads/2021/10/Tanzliste-Line-Dance-Albig-Tanzkreis-1.pdf) confirms the choreography, song and teaching link. Publication was deferred from earlier runs by source credential issues.

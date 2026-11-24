@@ -99,3 +99,7 @@ Both printable PDFs were verified.
 ## November 22 addition
 
 Damn!!!!! by Rob Fowler, 48 counts, 4 walls, Improver, to Damn! (feat. Dave Mustaine) by Brett Kissel. [Sheet and PDF](https://www.copperknob.co.uk/stepsheets/9S5Y4DC/damn/download/pdf). [Selected lesson](https://www.youtube.com/watch?v=rqsxETRAY-A) had 716 visible likes in the November 20 check, versus 22 and 18 on matching alternatives. All three reported embeddable playback. [Club program](https://tv-albig.de/wp-content/uploads/2021/10/Tanzliste-Line-Dance-Albig-Tanzkreis-1.pdf) confirms the choreography, song and teaching link. Publication was deferred from earlier runs by source credential issues.
+
+## November 24 addition
+
+Stand By Me by Raymond Sarlemijn & Roy Verdonk, 32 counts, 4 walls, Absolute Beginner, to Stand by Me (Ivan Jack Remix) by 45 Stars. [Printable sheet](https://www.copperknob.co.uk/stepsheets/62BHLD2/stand-by-me/download/pdf). [Selected matching lesson](https://www.youtube.com/watch?v=ZYNBWEo-GQE) had 10 visible likes in the direct check; the [Regina Cheung alternative](https://www.youtube.com/watch?v=Y5ahpUPOt5Q) had no visible count. Both reported embeddable playback. [Class program evidence](https://kkickscountry.collectorstash.com/dance-diary/thursday-aft-chirk/chirk-26-03-2026/) confirms continued teaching.

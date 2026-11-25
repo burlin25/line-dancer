@@ -103,3 +103,7 @@ Damn!!!!! by Rob Fowler, 48 counts, 4 walls, Improver, to Damn! (feat. Dave Must
 ## November 24 addition
 
 Stand By Me by Raymond Sarlemijn & Roy Verdonk, 32 counts, 4 walls, Absolute Beginner, to Stand by Me (Ivan Jack Remix) by 45 Stars. [Printable sheet](https://www.copperknob.co.uk/stepsheets/62BHLD2/stand-by-me/download/pdf). [Selected matching lesson](https://www.youtube.com/watch?v=ZYNBWEo-GQE) had 10 visible likes in the direct check; the [Regina Cheung alternative](https://www.youtube.com/watch?v=Y5ahpUPOt5Q) had no visible count. Both reported embeddable playback. [Class program evidence](https://kkickscountry.collectorstash.com/dance-diary/thursday-aft-chirk/chirk-26-03-2026/) confirms continued teaching.
+
+## November 25 addition
+
+Rocket to the Sun by Maddison Glover, 32 counts, 4 walls, Absolute Beginner, to What You've Done To Me by Samantha Jade. [Printable sheet](https://www.copperknob.co.uk/stepsheets/T948HNL/rocket-to-the-sun/download/pdf). [Selected lesson](https://www.youtube.com/watch?v=0dpphNS2uaY) had 1,800 likes in the indexed snapshot. [Dancezing alternative](https://www.youtube.com/watch?v=QLSqBzBNcJ8) matched the same choreography but exposed no count in the retrieved search snapshot. [Popularity evidence](https://www.countrydancingtonight.com/top-10-top-99-line-dances-on-copperknob-spring-2023/) reports its Crystal Boot award. Counts are snapshots, not live totals.

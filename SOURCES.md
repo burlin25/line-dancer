@@ -107,3 +107,7 @@ Stand By Me by Raymond Sarlemijn & Roy Verdonk, 32 counts, 4 walls, Absolute Beg
 ## November 25 addition
 
 Rocket to the Sun by Maddison Glover, 32 counts, 4 walls, Absolute Beginner, to What You've Done To Me by Samantha Jade. [Printable sheet](https://www.copperknob.co.uk/stepsheets/T948HNL/rocket-to-the-sun/download/pdf). [Selected lesson](https://www.youtube.com/watch?v=0dpphNS2uaY) had 1,800 likes in the indexed snapshot. [Dancezing alternative](https://www.youtube.com/watch?v=QLSqBzBNcJ8) matched the same choreography but exposed no count in the retrieved search snapshot. [Popularity evidence](https://www.countrydancingtonight.com/top-10-top-99-line-dances-on-copperknob-spring-2023/) reports its Crystal Boot award. Counts are snapshots, not live totals.
+
+## November 27 addition
+
+Cold Heart by Maddison Glover, 32 counts, 4 walls, Improver, to Cold Heart (PNAU Remix) by Elton John & Dua Lipa. [Printable sheet](https://www.copperknob.co.uk/stepsheets/3Y7VJLX/cold-heart/download/pdf). [Selected full teach](https://www.youtube.com/watch?v=UjqVjfv9PGU) had 749 visible likes in the direct check, compared with 258 on [Activ with Anke](https://www.youtube.com/watch?v=g7dqzv-cSrY). Both matched the choreography and reported embeddable playback. [Popularity evidence](https://www.countrydancingtonight.com/is-gives-me-shivers-the-most-popular-line-dance/) discusses its chart performance.

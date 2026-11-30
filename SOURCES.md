@@ -111,3 +111,13 @@ Rocket to the Sun by Maddison Glover, 32 counts, 4 walls, Absolute Beginner, to 
 ## November 27 addition
 
 Cold Heart by Maddison Glover, 32 counts, 4 walls, Improver, to Cold Heart (PNAU Remix) by Elton John & Dua Lipa. [Printable sheet](https://www.copperknob.co.uk/stepsheets/3Y7VJLX/cold-heart/download/pdf). [Selected full teach](https://www.youtube.com/watch?v=UjqVjfv9PGU) had 749 visible likes in the direct check, compared with 258 on [Activ with Anke](https://www.youtube.com/watch?v=g7dqzv-cSrY). Both matched the choreography and reported embeddable playback. [Popularity evidence](https://www.countrydancingtonight.com/is-gives-me-shivers-the-most-popular-line-dance/) discusses its chart performance.
+
+
+## November 30, 2026 review and addition
+
+The live song_requests table was empty at this run; no request IDs were reviewed. One addition today (below the five-per-day limit). Existing IDs preserved.
+
+- Storm and Stone by Maddison Glover (June 2022): Improver, 32 counts, 4 walls, to Run by Storm & Stone. [Verified printable original sheet](https://www.copperknob.co.uk/downloadsheetpdf?StepsheetID=161741) confirms the music, counts, walls, difficulty and phrased A/B structure. [Sheet page](https://www.copperknob.co.uk/stepsheets/S4BR33V/storm-and-stone).
+- [Selected matching English/Chinese dance and teach by LineDanceDallas5](https://www.youtube.com/watch?v=1OxfWEgemkw): 1,677 public likes in today's direct check, versus 224 for [Vivian Tu's matching teaching video](https://www.youtube.com/watch?v=lf-_NfsSoFE). Both reported playableInEmbed=true. The selected description explicitly identifies Maddison Glover, 32 counts, 4 walls and Run. This is the highest visible count among these two reviewed matches, not an exhaustive YouTube ranking; counts can change.
+- [Popularity evidence](https://www.countrydancingtonight.com/is-gives-me-shivers-the-most-popular-line-dance/) reports Storm and Stone's historical number-two chart position. This is historical popularity evidence, not a claim about today's ranking.
+- Also considered Gives Me Shivers / Shivers by Ed Sheeran; deferred as the catalog already contains Shivers to that song. No duplicate song added. Research kept bounded.

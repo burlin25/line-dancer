@@ -737,4 +737,25 @@ export const dances: Dance[] = [
     color: "#9a7557",
     image: "/images/dance-hall.png",
   },
+  {
+    "id": "storm-and-stone",
+    "name": "Storm and Stone",
+    "choreographer": "Maddison Glover",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 4,
+    "song": "Run",
+    "artist": "Storm & Stone",
+    "description": "A phrased routine with toe-heel crosses, coaster steps, and diagonal walks.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/S4BR33V/storm-and-stone",
+    "pdfUrl": "https://www.copperknob.co.uk/downloadsheetpdf?StepsheetID=161741",
+    "videoId": "1OxfWEgemkw",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Coaster step",
+      "Phrased"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png"
+  },
 ];

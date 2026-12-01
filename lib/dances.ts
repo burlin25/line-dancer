@@ -758,4 +758,48 @@ export const dances: Dance[] = [
     "color": "#9a7557",
     "image": "/images/dance-hall.png"
   },
+  {
+    "id": "ghosted",
+    "name": "Ghosted",
+    "choreographer": "Niels Poulsen",
+    "level": "Intermediate",
+    "counts": 64,
+    "walls": 2,
+    "song": "Ghosted",
+    "artist": "Taylor Moss",
+    "description": "A country routine with mambo steps, sailor turns, and Dorothy steps.",
+    "sheetUrl": "https://www.linedance.com/dance/175314/ghosted",
+    "pdfUrl": "https://linedance.dk/Stepsheets/Ghosted.pdf",
+    "videoId": "LaC5zBl_BRE",
+    "videoLabel": "Demo & walkthrough · Niels B. Poulsen",
+    "tags": [
+      "Sailor step",
+      "Dorothy step"
+    ],
+    "notes": "Two restarts after 48 counts on walls 2 and 4.",
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png"
+  },
+  {
+    "id": "codigo",
+    "name": "Codigo",
+    "choreographer": "Pat Stott",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Codigo",
+    "artist": "George Strait",
+    "description": "A country favorite with weaves, rumba steps, and a coaster cross.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/V5WXF2H/codigo",
+    "pdfUrl": "https://www.countrymusicanddance.com/documents/file/codigo-ID130311.pdf",
+    "videoId": "qOU48uhELgc",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Weave",
+      "Coaster step"
+    ],
+    "notes": "Published level: High Beginner. Restart after 8 counts on wall 3.",
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png"
+  },
 ];

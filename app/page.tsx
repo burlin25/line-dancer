@@ -8,7 +8,7 @@ import { dances, type Dance } from "@/lib/dances";
 type Status = "Want to learn" | "Learning" | "I know it";
 type Progress = { status: Status; rating?: number; notes?: string };
 type Collection = Record<string, Progress>;
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 24;
 
 function searchText(value: string) {
   return value.normalize("NFD")
@@ -35,7 +35,7 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const [level, setLevel] = useState("All levels");
   const [statusFilter, setStatusFilter] = useState("All dances");
-  const [sort, setSort] = useState("Featured");
+  const [sort, setSort] = useState("Name A–Z");
   const [selected, setSelected] = useState<Dance | null>(null);
   const [toast, setToast] = useState("");
   const [storageError, setStorageError] = useState(false);
@@ -84,6 +84,7 @@ export default function Home() {
     ].join(" "));
     return searchTerms.every(term => searchable.includes(term));
   });
+  if (sort === "Recently added") filtered = [...filtered].reverse();
   if (sort === "Name A–Z") filtered = [...filtered].sort((a,b) => a.name.localeCompare(b.name));
   if (sort === "Easiest first") filtered = [...filtered].sort((a,b) => ["Beginner","Improver","Intermediate"].indexOf(a.level) - ["Beginner","Improver","Intermediate"].indexOf(b.level));
   const savedCount = Object.keys(collection).length;
@@ -96,15 +97,19 @@ export default function Home() {
     </div></header>
 
     <main className="main-content">
-      {page === "collection" && <div className="collection-heading">
-        <h1>My dances</h1>
-        <div className="collection-stats"><span><strong>{savedCount}</strong> saved {savedCount === 1 ? "dance" : "dances"}</span><span className="stat-divider"/><span><strong>{knownCount}</strong> learned <Check size={15}/></span></div></div>}
-
+      <div className="library-heading"><div><p className="eyebrow">YOUR POCKET DANCE LIBRARY</p><h1>{page === "discover" ? "Find your next dance." : "Your dances, in one place."}</h1><p>{page === "discover" ? "Find a song. Learn the steps. Make it yours." : "Pick up where you left off, or revisit one you know."}</p></div>{page === "discover" && <SongRequest />}</div>
+      <div className="library-summary" aria-label="Your dance library"><span><strong>{dances.length}</strong> dances to explore</span><span><strong>{knownCount}</strong> you know</span><span><strong>{savedCount - knownCount}</strong> to practice</span></div>
       <section className="dance-section">
-        <div className="section-heading">{page === "discover" ? <h1>Discover dances</h1> : <h2>Your collection</h2>}<div className="discover-actions"><label className="sort-control"><span className="sr-only">Sort dances</span><select value={sort} onChange={e => setSort(e.target.value)}><option>Featured</option><option>Name A–Z</option><option>Easiest first</option></select><ChevronDown size={14}/></label>{page === "discover" && <SongRequest />}</div></div>
+        <div className="section-heading"><h2>{page === "discover" ? "Discover" : "My dances"}</h2><label className="sort-control"><span className="sr-only">Sort dances</span><select value={sort} onChange={e => setSort(e.target.value)}><option>Name A–Z</option><option>Recently added</option><option>Easiest first</option></select><ChevronDown size={14}/></label></div>
         <div className="filter-bar"><label className="search-field"><Search size={19}/><input placeholder="Search dances, songs, artists…" aria-label="Search dances, songs, artists" value={query} onChange={e=>setQuery(e.target.value)}/>{query && <button aria-label="Clear search" onClick={()=>setQuery("")}><X size={16}/></button>}</label><div className="level-filters" aria-label="Filter by difficulty">{["All levels","Beginner","Improver","Intermediate"].map(l=><button aria-pressed={level===l} key={l} className={level===l?"selected":""} onClick={()=>setLevel(l)}>{l}</button>)}</div></div>
         {page === "collection" && savedCount > 0 && <div className="status-filters">{["All dances",...statuses].map(s=><button className={statusFilter===s?"selected":""} key={s} onClick={()=>setStatusFilter(s)}>{s}<span>{s==="All dances"?savedCount:Object.values(collection).filter(p=>p.status===s).length}</span></button>)}</div>}
-        {filtered.length > 0 ? <div className="dance-grid">{filtered.slice(0, visibleCount).map((dance) => <DanceCard key={dance.id} dance={dance} progress={collection[dance.id]} onOpen={()=>setSelected(dance)} onSave={()=>toggleSave(dance)} onToggleKnown={() => update(dance.id, { status: collection[dance.id]?.status === "I know it" ? "Want to learn" : "I know it" })}/>)}</div> : <div className="empty-state"><span className="empty-icon">{savedCount===0 && page==="collection" ? <Boot/> : <Search size={30}/>}</span><h3>{savedCount===0 && page==="collection" ? "No saved dances yet" : "No matches"}</h3><p>{savedCount===0 && page==="collection" ? "Tap the bookmark on a dance to save it here." : "Try a different search or level."}</p><button className="primary-button" onClick={()=>{if(savedCount===0&&page==="collection") navigate("discover");else{setQuery("");setLevel("All levels");setStatusFilter("All dances");}}}>{savedCount===0&&page==="collection"?"Discover dances":"Clear filters"}<ArrowRight size={16}/></button></div>}
+        <div className="results-heading"><span>{filtered.length} {filtered.length === 1 ? "dance" : "dances"}</span><span>Tutorials & printable steps</span></div>
+        {filtered.length > 0 ? <div className="dance-grid">{filtered.slice(0, visibleCount).map((dance, index) => {
+          const letter = /^[a-z]/i.test(dance.name) ? dance.name[0].toUpperCase() : "#";
+          const previous = filtered[index - 1];
+          const previousLetter = previous && (/^[a-z]/i.test(previous.name) ? previous.name[0].toUpperCase() : "#");
+          return <div className="library-entry" key={dance.id}>{sort === "Name A–Z" && letter !== previousLetter && <h3 className="letter-heading">{letter}</h3>}<DanceCard dance={dance} progress={collection[dance.id]} onOpen={()=>setSelected(dance)} onSave={()=>toggleSave(dance)} onToggleKnown={() => update(dance.id, { status: collection[dance.id]?.status === "I know it" ? "Want to learn" : "I know it" })}/></div>;
+        })}</div> : <div className="empty-state"><span className="empty-icon">{savedCount===0 && page==="collection" ? <Boot/> : <Search size={30}/>}</span><h3>{savedCount===0 && page==="collection" ? "No saved dances yet" : "No matches"}</h3><p>{savedCount===0 && page==="collection" ? "Tap the bookmark on a dance to save it here." : "Try a different search or level."}</p><button className="primary-button" onClick={()=>{if(savedCount===0&&page==="collection") navigate("discover");else{setQuery("");setLevel("All levels");setStatusFilter("All dances");}}}>{savedCount===0&&page==="collection"?"Discover dances":"Clear filters"}<ArrowRight size={16}/></button></div>}
         {filtered.length > 0 && (
           <div className="catalog-pagination">
             <p role="status">Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} {filtered.length === 1 ? "dance" : "dances"}</p>
@@ -146,16 +151,13 @@ function DanceCard({ dance, progress, onOpen, onSave, onToggleKnown }: {
   onToggleKnown: () => void;
 }) {
   const known = progress?.status === "I know it";
-  return <article className="dance-card"><div className="card-art" style={{ backgroundColor: dance.color }}><button className="card-image-button" onClick={onOpen} aria-label={`Open ${dance.name}`}><LessonArtwork dance={dance} /><span className="card-image-shade"/><span className="art-title">{dance.name}</span></button><span className={`level-badge level-${dance.level.toLowerCase()}`}><i/>{dance.level}</span><button className={`save-button ${progress?"saved":""}`} onClick={onSave} aria-label={`${progress?"Remove":"Save"} ${dance.name}`} aria-pressed={!!progress}><Bookmark size={18} fill={progress?"currentColor":"none"}/></button><button
-    type="button"
-    className="card-known"
-    aria-pressed={known}
-    aria-label={`I know it: ${dance.name}`}
-    onClick={onToggleKnown}
-  >
-    <Check size={16} aria-hidden="true" />
-    <span>I know it</span>
-  </button><span className="card-counts">{dance.counts} counts<span>·</span>{dance.walls} walls</span></div><div className="card-body"><div className="card-title-row"><button className="card-title" onClick={onOpen}>{dance.name}</button>{progress?.status==="I know it"&&<span className="known-check" title="I know it"><Check size={15}/></span>}</div><p className="song-name"><Music2 size={13}/><span>{dance.song} · {dance.artist}</span></p><p className="card-description">{dance.description}</p><div className="card-bottom"><span className={progress?"progress-label":"choreographer"}>{progress?<><span className={`status-dot ${progress.status==="I know it"?"known":""}`}/>{progress.status}</>:dance.choreographer}</span><button onClick={onOpen} className="learn-link">{progress?"Keep dancing":"Learn dance"}<ArrowRight size={15}/></button></div></div></article>;
+  return <article className={`dance-row ${known ? "dance-row-known" : ""}`}>
+    <button className="row-main" onClick={onOpen} aria-label={`Open ${dance.name}`}>
+      <span className="row-art" style={{backgroundColor:dance.color}}><LessonArtwork dance={dance}/><Play size={16}/></span>
+      <span className="row-copy"><strong>{dance.name}</strong><span className="row-song">{dance.song} · {dance.artist}</span><span className="row-meta"><span className={`row-level level-${dance.level.toLowerCase()}`}>{dance.level}</span><span>{dance.counts} counts · {dance.walls} walls</span>{progress && <span className="row-status">{progress.status}</span>}</span></span>
+    </button>
+    <div className="row-actions"><button type="button" className="row-known" aria-pressed={known} aria-label={`I know it: ${dance.name}`} title="I know it" onClick={onToggleKnown}><Check size={19}/><span>Know it</span></button><button className={`row-save ${progress ? "saved" : ""}`} onClick={onSave} aria-label={`${progress ? "Remove" : "Save"} ${dance.name}`} aria-pressed={!!progress}><Bookmark size={18} fill={progress ? "currentColor" : "none"}/></button></div>
+  </article>;
 }
 
 function useDialog(onClose:()=>void) {

@@ -802,4 +802,46 @@ export const dances: Dance[] = [
     "color": "#9a7557",
     "image": "/images/dance-hall.png"
   },
+  {
+    "id": "little-red-book",
+    "name": "Little Red Book",
+    "choreographer": "Dee Musk",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "You're More Than a Number in My Little Red Book",
+    "artist": "The Drifters",
+    "description": "A singalong beginner dance with weaves, side shuffles, and a quarter turn.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/N9JNC7N/little-red-book",
+    "pdfUrl": "https://tolharndor.org/ldance/littleredbook.pdf",
+    "videoId": "udfY9qBkGOg",
+    "videoLabel": "Demo & walkthrough",
+    "tags": [
+      "Weave",
+      "Chasse"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png"
+  },
+  {
+    "id": "irish-stew",
+    "name": "Irish Stew",
+    "choreographer": "Lois Lightfoot",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 4,
+    "song": "Irish Stew",
+    "artist": "Sham Rock",
+    "description": "An upbeat Celtic routine with claps, heel switches, and sailor steps.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/3ZGYHF5/irish-stew",
+    "pdfUrl": "https://www.linedance.dk/Stepsheets/Irish_Stew.pdf",
+    "videoId": "V2v5ChBBGkY",
+    "videoLabel": "Teach & dance · Enjoy Country Dance",
+    "tags": [
+      "Sailor step",
+      "Coaster step"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png"
+  },
 ];

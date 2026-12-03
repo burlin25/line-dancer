@@ -1,0 +1,702 @@
+{
+  "reviewedAt": "2026-12-03",
+  "scope": "All 45 current videos checked for date, public likes and embeddability. Detailed replacement searches prioritized pre-2020 uploads; 11 replacements. Teaching quality inferred from instructor descriptions, chapter coverage and matching choreography, not a complete audiovisual review.",
+  "policy": "User requested newer lessons, so new candidates were compared with one another; old lifetime likes do not veto a newer instructional upgrade. Likes unavailable are not zero. Popularity comparison is bounded, not exhaustive.",
+  "existing": [
+    {
+      "id": "a-bar-song",
+      "name": "A Bar Song",
+      "choreographer": "Ben Murphy",
+      "videoId": "ZwxZKYeJ570",
+      "date": "2025-05-29T15:56:06-07:00",
+      "likes": "2035",
+      "title": "A Bar Song Line Dance Tutorial - YouTube",
+      "embed": true
+    },
+    {
+      "id": "boot-scootin-boogie",
+      "name": "Boot Scootin’ Boogie",
+      "choreographer": "Bill Bader",
+      "videoId": "bfqaT0hnZdA",
+      "date": "2021-12-28T08:00:10-08:00",
+      "likes": "9770",
+      "title": "Boot Scootin Boogie Line Dance Tutorial - YouTube",
+      "embed": true
+    },
+    {
+      "id": "copperhead-road",
+      "name": "Copperhead Road",
+      "choreographer": "Steve Smith",
+      "videoId": "av13Vxce8Qw",
+      "date": "2022-08-31T08:53:33-07:00",
+      "likes": "732",
+      "title": "&quot;COPPERHEAD ROAD&quot; LINE DANCE | Steve Earle | BEGINNER DANCE TUTORIAL | Step-by Step &amp; Back-view! - YouTube",
+      "embed": true
+    },
+    {
+      "id": "texas-hold-em",
+      "name": "Texas Hold ’Em",
+      "choreographer": "Guylaine Bourdages",
+      "videoId": "OArFg3Uprds",
+      "date": "2024-03-22T16:48:18-07:00",
+      "likes": "1677",
+      "title": "Texas Hold &#39;Em - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "watermelon-crawl",
+      "name": "Watermelon Crawl",
+      "choreographer": "Sue Lipscomb",
+      "videoId": "0W9I8QoWQHs",
+      "date": "2020-05-05T19:00:02-07:00",
+      "likes": "1916",
+      "title": "Watermelon Crawl Line Dance Tutorial - YouTube",
+      "embed": true
+    },
+    {
+      "id": "american-kids",
+      "name": "American Kids",
+      "choreographer": "Randy Pelletier",
+      "videoId": "NawsI5zfNw4",
+      "date": "2015-02-10T07:24:40-08:00",
+      "likes": "1457",
+      "title": "American Kids - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "shivers",
+      "name": "Shivers",
+      "choreographer": "Alison Metelnick & Peter Metelnick",
+      "videoId": "vMPtLGA0Ch8",
+      "date": "2021-09-15T13:31:56-07:00",
+      "likes": "639",
+      "title": "Shivers - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "good-time",
+      "name": "Good Time",
+      "choreographer": "Jenny Cain",
+      "videoId": "rs5f8CYyLBo",
+      "date": "2008-06-25T16:09:27-07:00",
+      "likes": "8943",
+      "title": "&quot;Good Time&quot; Line Dance Instruction Video - YouTube",
+      "embed": true
+    },
+    {
+      "id": "cupid-shuffle",
+      "name": "Cupid Shuffle",
+      "choreographer": "Bernard Bryson",
+      "videoId": "iJQKBk4oDr4",
+      "date": "2007-07-19T13:28:12-07:00",
+      "likes": "3998",
+      "title": "Cupid - Cupid Shuffle (Instructional Video) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "tush-push",
+      "name": "Tush Push",
+      "choreographer": "Jim Ferrazzano",
+      "videoId": "1Ypvtyz6L4k",
+      "date": "2020-04-07T18:30:00-07:00",
+      "likes": "2174",
+      "title": "Tush Push Line Dance Tutorial - YouTube",
+      "embed": true
+    },
+    {
+      "id": "the-git-up",
+      "name": "The Git Up",
+      "choreographer": "Blanco Brown, Damon D’Amico & Dave Serfling",
+      "videoId": "76IAnVEwT5Q",
+      "date": "2019-05-15T17:44:58-07:00",
+      "likes": "116120",
+      "title": "Blanco Brown - The Git Up (Tutorial) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "that-honky-tonk-highway",
+      "name": "That Honky Tonk Highway",
+      "choreographer": "Maggie Shipley",
+      "videoId": "QZdkJnzUU3s",
+      "date": "2023-05-06T04:07:41-07:00",
+      "likes": "55",
+      "title": "Honky-tonk highway (tutorial) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "choosin-texas",
+      "name": "Choosin’ Texas",
+      "choreographer": "Nidhi Risi",
+      "videoId": "dZ9ytAcP8bY",
+      "date": "2026-01-23T23:39:29-08:00",
+      "likes": "2467",
+      "title": "Choosin&#39; Texas - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "miles-on-it",
+      "name": "Miles On It",
+      "choreographer": "Andrew Hayes",
+      "videoId": "9KKkbDN4i-s",
+      "date": "2024-08-14T07:55:29-07:00",
+      "likes": "81",
+      "title": "Miles On It Line Dance Tutorial l Absolute Beginner l 마일스 온 잇 라인댄스 설명영상 l Linedancequeen - YouTube",
+      "embed": true
+    },
+    {
+      "id": "heel-toe-rodeo",
+      "name": "Heel, Toe, Rodeo",
+      "choreographer": "Gary O’Reilly",
+      "videoId": "GlX5aX-sqfM",
+      "date": "2024-11-25T20:28:17-08:00",
+      "likes": "137",
+      "title": "Heel, Toe, Rodeo Line Dance (Dance &amp; Teach, Démo &amp; Explications / French &amp; English) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "honky-tonk-way",
+      "name": "Honky Tonk Way",
+      "choreographer": "Landon James Purvis & Mark Paulino",
+      "videoId": "h0_sQ-O4hts",
+      "date": "2022-02-16T11:41:34-08:00",
+      "likes": "505",
+      "title": "Ian Munsick - I See Country, Line Dance Tutorial (Honky Tonk Way) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "boots-on-the-ground-with-clacker-fan",
+      "name": "Boots on the Ground (With Clacker Fan)",
+      "choreographer": "Tre Little",
+      "videoId": "VbZu4TcaOkw",
+      "date": "2025-02-17T17:45:02-08:00",
+      "likes": "40",
+      "title": "Boots on the Ground Lesson.  Where them fans at?  803Fresh.  Tre Little - YouTube",
+      "embed": true
+    },
+    {
+      "id": "electric-slide",
+      "name": "Electric Slide",
+      "choreographer": "Ric Silver",
+      "videoId": "vY_v-BXT4Cw",
+      "date": "2013-04-13T13:55:53-07:00",
+      "likes": "11",
+      "title": "Electric Slide ~ Ric Silvern - Line Dance (Walk thru &amp; danced) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "wobble",
+      "name": "Wobble",
+      "choreographer": "Vic Brentnell",
+      "videoId": "LRIIRyjm2aM",
+      "date": "2020-08-14T10:59:02-07:00",
+      "likes": "80",
+      "title": "WOBBLE - Line Dance LESSON - YouTube",
+      "embed": true
+    },
+    {
+      "id": "mamma-maria",
+      "name": "Mamma Maria",
+      "choreographer": "Frank Trace",
+      "videoId": "SIKewyuj6DU",
+      "date": "2010-06-26T09:56:07-07:00",
+      "likes": "15",
+      "title": "Mamma Maria (Dance &amp; Walk thru) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "lonely-drum",
+      "name": "Lonely Drum",
+      "choreographer": "Darren Mitchell",
+      "videoId": "VhzTAeHoH18",
+      "date": "2017-07-08T23:17:13-07:00",
+      "likes": "6001",
+      "title": "Lonely Drum - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "chill-factor",
+      "name": "Chill Factor",
+      "choreographer": "Daniel Whittaker & Hayley Westhead",
+      "videoId": "jx8B1FOjhgE",
+      "date": "2016-09-05T16:10:35-07:00",
+      "likes": "914",
+      "title": "Chill Factor - Candy Sherwin - YouTube",
+      "embed": true
+    },
+    {
+      "id": "the-wolf",
+      "name": "The Wolf",
+      "choreographer": "Gemma Ridyard",
+      "videoId": "_KSsj1aAR20",
+      "date": "2018-02-21T03:49:17-08:00",
+      "likes": null,
+      "title": "The Wolf - Line Dance (Dance &amp; Teaching in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "country-girl-shake",
+      "name": "Country Girl Shake",
+      "choreographer": "Michele Adlam & Maria Hennings Hunt",
+      "videoId": "wwg_O0nu2kc",
+      "date": "2013-07-27T14:15:07-07:00",
+      "likes": "607",
+      "title": "COUNTRY GIRL SHAKE Line Dance (Dance &amp; Teach in French) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "champagne-promise",
+      "name": "Champagne Promise",
+      "choreographer": "Tina Argyle",
+      "videoId": "54i2I9RiGUk",
+      "date": "2017-04-08T22:40:37-07:00",
+      "likes": "1849",
+      "title": "Champagne Promise - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "ah-si",
+      "name": "Ah Si!",
+      "choreographer": "Rita Masur",
+      "videoId": "oxGaIxNBpM4",
+      "date": "2010-01-31T19:13:42-08:00",
+      "likes": "181",
+      "title": "Ah Si! - Line Dance (Demo &amp; Walk Through) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "footloose",
+      "name": "Footloose",
+      "choreographer": "Rob Fowler",
+      "videoId": "tm1zXXjDiuc",
+      "date": "2022-11-30T02:17:10-08:00",
+      "likes": "727",
+      "title": "[COURS] FOOTLOOSE de Rob FOWLER, enseignée par Lilly WEST - YouTube",
+      "embed": true
+    },
+    {
+      "id": "3-tequila-floor",
+      "name": "3 Tequila Floor",
+      "choreographer": "Maddison Glover & Jo Thompson Szymanski",
+      "videoId": "KImVQIzwdNw",
+      "date": "2023-03-18T21:04:13-07:00",
+      "likes": "572",
+      "title": "3 Tequila Floor - Line Dance (Dance &amp; Teach) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "more-usher",
+      "name": "More",
+      "choreographer": "Mark Paulino, Jeff James & Patti Pisoni Brione",
+      "videoId": "c1XAWKExABk",
+      "date": "2024-05-27T05:41:59-07:00",
+      "likes": "17",
+      "title": "최신라인댄스_스텝설명More_LINE DANCE TUTORIAL - YouTube",
+      "embed": true
+    },
+    {
+      "id": "fireball",
+      "name": "Fireball",
+      "choreographer": "Kate Sala",
+      "videoId": "gkNFdzSwXBg",
+      "date": "2014-08-20T15:17:49-07:00",
+      "likes": "321",
+      "title": "Fireball - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "a-little-bit-lit",
+      "name": "A Little Bit Lit",
+      "choreographer": "Rob Fowler",
+      "videoId": "mOJNH_8ojHY",
+      "date": "2017-08-04T00:03:41-07:00",
+      "likes": "346",
+      "title": "A Little Bit Lit - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "come-dance-with-me",
+      "name": "Come Dance With Me",
+      "choreographer": "Jo Thompson Szymanski",
+      "videoId": "8uFEWqgtGZg",
+      "date": "2014-10-01T16:59:48-07:00",
+      "likes": "58",
+      "title": "Come Dance With Me｜Line Dance by Jo Thompson｜Demo &amp; Walkthru｜與我共舞｜含導跳 - YouTube",
+      "embed": true
+    },
+    {
+      "id": "jerusalema",
+      "name": "Jerusalema",
+      "choreographer": "Colin Ghys, Alison Johnstone & The Zezura Shona People",
+      "videoId": "iPhhHTiXMu4",
+      "date": "2020-07-05T09:49:54-07:00",
+      "likes": null,
+      "title": "JERUSALEMA -Line Dance(Colin Ghys &amp; Alison Johnstone),July 2020(demo &amp; walk through) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "canadian-stomp",
+      "name": "Canadian Stomp",
+      "choreographer": "Cindy Hall & Ginny Smith",
+      "videoId": "fegYpjnCmsk",
+      "date": "2025-07-20T20:12:28-07:00",
+      "likes": "263",
+      "title": "Canadian Stomp Line Dance Tutorial - YouTube",
+      "embed": true
+    },
+    {
+      "id": "senorita-la-la-la",
+      "name": "Senorita La-La-La",
+      "choreographer": "Julia Wetzel",
+      "videoId": "JGE0k1jWMIg",
+      "date": "2019-07-01T15:20:59-07:00",
+      "likes": "6190",
+      "title": "Senorita La-La-La - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "damn",
+      "name": "Damn!!!!!",
+      "choreographer": "Rob Fowler",
+      "videoId": "rqsxETRAY-A",
+      "date": "2018-07-25T14:46:40-07:00",
+      "likes": "717",
+      "title": "Damn!!!!! - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "stand-by-me",
+      "name": "Stand By Me",
+      "choreographer": "Raymond Sarlemijn & Roy Verdonk",
+      "videoId": "ZYNBWEo-GQE",
+      "date": "2023-11-03T07:57:19-07:00",
+      "likes": "10",
+      "title": "Stand by me - Raymond Sarlemijn &amp; Roy Verdonk - teach and learn with Anke - YouTube",
+      "embed": true
+    },
+    {
+      "id": "rocket-to-the-sun",
+      "name": "Rocket to the Sun",
+      "choreographer": "Maddison Glover",
+      "videoId": "0dpphNS2uaY",
+      "date": "2019-02-07T23:10:24-08:00",
+      "likes": "1931",
+      "title": "Rocket To The Sun - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "cold-heart",
+      "name": "Cold Heart",
+      "choreographer": "Maddison Glover",
+      "videoId": "UjqVjfv9PGU",
+      "date": "2021-11-15T21:06:34-08:00",
+      "likes": "750",
+      "title": "Cold Heart   Full Teach - YouTube",
+      "embed": true
+    },
+    {
+      "id": "storm-and-stone",
+      "name": "Storm and Stone",
+      "choreographer": "Maddison Glover",
+      "videoId": "1OxfWEgemkw",
+      "date": "2022-06-29T21:34:13-07:00",
+      "likes": "1677",
+      "title": "Storm and Stone - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "ghosted",
+      "name": "Ghosted",
+      "choreographer": "Niels Poulsen",
+      "videoId": "LaC5zBl_BRE",
+      "date": "2023-06-28T07:47:22-07:00",
+      "likes": "347",
+      "title": "Ghosted, by Niels Poulsen (Demo and walk-through) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "codigo",
+      "name": "Codigo",
+      "choreographer": "Pat Stott",
+      "videoId": "qOU48uhELgc",
+      "date": "2019-01-07T16:49:42-08:00",
+      "likes": "2249",
+      "title": "Codigo - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    },
+    {
+      "id": "little-red-book",
+      "name": "Little Red Book",
+      "choreographer": "Dee Musk",
+      "videoId": "udfY9qBkGOg",
+      "date": "2021-03-12T03:57:32-08:00",
+      "likes": "224",
+      "title": "LITTLE RED BOOK - Line Dance Demo &amp; Walk Through - YouTube",
+      "embed": true
+    },
+    {
+      "id": "irish-stew",
+      "name": "Irish Stew",
+      "choreographer": "Lois Lightfoot",
+      "videoId": "V2v5ChBBGkY",
+      "date": "2023-03-22T01:46:23-07:00",
+      "likes": "176",
+      "title": "IRISH STEW Line Dance - Teach and Dance - YouTube",
+      "embed": true
+    },
+    {
+      "id": "lay-low",
+      "name": "Lay Low",
+      "choreographer": "Darren Bailey",
+      "videoId": "aTBdKD2YdUw",
+      "date": "2015-08-26T08:22:03-07:00",
+      "likes": "864",
+      "title": "Lay Low - Line Dance (Dance &amp; Teach in English &amp; 中文) - YouTube",
+      "embed": true
+    }
+  ],
+  "candidates": [
+    {
+      "videoId": "FIhJupg5Rqs",
+      "embed": true,
+      "date": "2024-10-29T20:35:21-07:00",
+      "likes": "314",
+      "title": "How To Do the Cupid Shuffle | Step By Step Tutorial - YouTube"
+    },
+    {
+      "videoId": "9JpQ46SpaRs",
+      "embed": true,
+      "date": "2024-04-18T08:08:28-07:00",
+      "likes": "52",
+      "title": "Cupid Shuffle - Cupid | Dance Tutorial | @TUI SUNEO Entertainment - YouTube"
+    },
+    {
+      "videoId": "Vq4EGWg_UAc",
+      "embed": true,
+      "date": "2024-06-25T04:39:14-07:00",
+      "likes": null,
+      "title": "Cupid Shuffle Line Dance - Tutorial - YouTube"
+    },
+    {
+      "videoId": "bxvf9Xe_vX8",
+      "embed": true,
+      "date": "2024-10-15T06:51:10-07:00",
+      "likes": "2337",
+      "title": "How To Do the Electric Slide | Step By Step Tutorial - YouTube"
+    },
+    {
+      "videoId": "RSHfMQ_RuZA",
+      "embed": true,
+      "date": "2024-09-23T14:40:00-07:00",
+      "likes": "238",
+      "title": "Linedance ElectricSlide-FantasyGirl-Freestyle  lernen: Die eine Technik, die einfach niemand erklärt - YouTube"
+    },
+    {
+      "videoId": "y8XpuVkCnLc",
+      "embed": true,
+      "date": "2024-01-22T06:02:43-08:00",
+      "likes": null,
+      "title": "Ah Si! Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "t5YBKMQCQTw",
+      "embed": true,
+      "date": "2025-06-29T05:45:12-07:00",
+      "likes": "8",
+      "title": "Mamma Maria Line Dance (Tutorial English &amp; French / Tutoriel Anglais &amp; Français) - YouTube"
+    },
+    {
+      "videoId": "_GT9-AcfQPY",
+      "embed": true,
+      "date": "2020-04-21T18:45:00-07:00",
+      "likes": "2043",
+      "title": "Good Time Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "icSzc71imGg",
+      "embed": true,
+      "date": "2023-03-10T10:35:33-08:00",
+      "likes": null,
+      "title": "Come Dance With Me Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "2EKOY-ihyFM",
+      "embed": true,
+      "date": "2023-03-10T10:35:38-08:00",
+      "likes": null,
+      "title": "Come Dance With Me Line Dance Demo - YouTube"
+    },
+    {
+      "videoId": "xoUHMiC-efU",
+      "embed": true,
+      "date": "2023-07-07T16:30:32-07:00",
+      "likes": "148",
+      "title": "COUNTRY GIRL SHAKE Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "ANKR2Nebj1g",
+      "embed": true,
+      "date": "2024-08-15T21:30:03-07:00",
+      "likes": "135",
+      "title": "【Line Dance Tutorial】Chill Factor - YouTube"
+    },
+    {
+      "videoId": "bi3G4jq-VS8",
+      "embed": true,
+      "date": "2024-04-17T13:14:36-07:00",
+      "likes": "10",
+      "title": "CHILL FACTOR line dance  demo and tutorial - YouTube"
+    },
+    {
+      "videoId": "TTZas7-zg0o",
+      "embed": true,
+      "date": "2023-02-07T12:00:10-08:00",
+      "likes": "1011",
+      "title": "Lonely Drum Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "EeNz7zP5Ao8",
+      "embed": true,
+      "date": "2020-07-23T04:19:07-07:00",
+      "likes": "465",
+      "title": "Champagne Promise Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "ipGQrVhOXGA",
+      "embed": true,
+      "date": "2020-06-04T18:15:00-07:00",
+      "likes": "1398",
+      "title": "American Kids Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "mK5x1POelzE",
+      "embed": true,
+      "date": "2021-07-28T15:24:07-07:00",
+      "likes": "108",
+      "title": "LAY LOW - Line Dance Demo &amp; Walk Through - YouTube"
+    },
+    {
+      "videoId": "k7RE_9Huj6g",
+      "embed": true,
+      "date": "2023-08-24T07:00:23-07:00",
+      "likes": "24",
+      "title": "Lay low line dance tutorial Improver choreography by Darren Bailey - YouTube"
+    },
+    {
+      "videoId": "j0ibAbdHLxw",
+      "embed": true,
+      "date": "2024-04-16T16:35:33-07:00",
+      "likes": "18",
+      "title": "Good Time Line Dance Tutorial - Jenny Cain - YouTube"
+    },
+    {
+      "videoId": "N8uVSXVI0TY",
+      "embed": true,
+      "date": "2024-02-06T20:43:18-08:00",
+      "likes": "1",
+      "title": "Good Time - Line Dance Tutorial - Teach - YouTube"
+    },
+    {
+      "videoId": "2eJh4iA7EEE",
+      "embed": true,
+      "date": "2020-03-14T14:06:08-07:00",
+      "likes": "102",
+      "title": "Codigo - Line Dance - Teach &amp; Demo - Deutsch - YouTube"
+    },
+    {
+      "videoId": "QLSqBzBNcJ8",
+      "embed": true,
+      "date": "2020-07-29T09:01:09-07:00",
+      "likes": null,
+      "title": "Line Dance - &quot;Rocket to the Sun&quot; - teach - YouTube"
+    },
+    {
+      "videoId": "jxM_qU9NxNI",
+      "embed": true,
+      "date": "2023-03-15T06:15:03-07:00",
+      "likes": "71",
+      "title": "Learn Senorita La La La in 4 Minutes [Shawn Mendes, Camila Cabello] Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "oK-v0mJkWPc",
+      "embed": true,
+      "date": "2023-12-18T11:25:11-08:00",
+      "likes": "51",
+      "title": "SENORITA LA-LA-LA 🪇💃 Line Dance Tutorial - YouTube"
+    },
+    {
+      "videoId": "9gygok6qrdg",
+      "embed": true,
+      "date": "2021-10-18T11:09:27-07:00",
+      "likes": null,
+      "title": "Damn - Teach &amp; Dance - YouTube"
+    }
+  ],
+  "replacements": [
+    {
+      "danceId": "american-kids",
+      "oldVideo": "NawsI5zfNw4",
+      "newVideo": "ipGQrVhOXGA",
+      "reason": "2020 lesson matches Randy Pelletier, with each eight-count, cumulative practice, and restart instruction."
+    },
+    {
+      "danceId": "good-time",
+      "oldVideo": "rs5f8CYyLBo",
+      "newVideo": "_GT9-AcfQPY",
+      "reason": "2020 lesson with all six eight-count sections and cumulative practice. Higher visible likes than the reviewed 2024 lessons."
+    },
+    {
+      "danceId": "cupid-shuffle",
+      "oldVideo": "iJQKBk4oDr4",
+      "newVideo": "FIhJupg5Rqs",
+      "reason": "2024 lesson; explicit choreographer credit and beginner breakdown. Highest visible likes among reviewed 2024 matching lessons."
+    },
+    {
+      "danceId": "electric-slide",
+      "oldVideo": "vY_v-BXT4Cw",
+      "newVideo": "bxvf9Xe_vX8",
+      "reason": "2024 beginner breakdown, explicitly mirrored and credited to Ric Silver. Higher visible likes than the other reviewed 2024 matching lesson."
+    },
+    {
+      "danceId": "mamma-maria",
+      "oldVideo": "SIKewyuj6DU",
+      "newVideo": "t5YBKMQCQTw",
+      "reason": "2025 English/French instruction, matching Frank Trace 32/4. Only 8 likes and 809 indexed views; a recency and instruction upgrade, not a popularity winner."
+    },
+    {
+      "danceId": "lonely-drum",
+      "oldVideo": "VhzTAeHoH18",
+      "newVideo": "TTZas7-zg0o",
+      "reason": "2023 lesson matches Darren Mitchell and teaches all 32 counts plus the tag; 1,011 visible likes."
+    },
+    {
+      "danceId": "chill-factor",
+      "oldVideo": "jx8B1FOjhgE",
+      "newVideo": "ANKR2Nebj1g",
+      "reason": "2024 tutorial explicitly credits Daniel Whittaker and Hayley Westhead, matching 48/4. Higher likes than the other reviewed 2024 full tutorial."
+    },
+    {
+      "danceId": "country-girl-shake",
+      "oldVideo": "wwg_O0nu2kc",
+      "newVideo": "xoUHMiC-efU",
+      "reason": "2023 lesson explicitly matches both choreographers and teaches every eight-count, then the full 32. AZ variation starts separately at 10:49; use the main lesson for the linked sheet. A reviewed 2025 simplified version modifies choreography and was rejected."
+    },
+    {
+      "danceId": "champagne-promise",
+      "oldVideo": "54i2I9RiGUk",
+      "newVideo": "EeNz7zP5Ao8",
+      "reason": "2020 full tutorial explicitly credits Tina Argyle; 465 visible likes, newer English instruction than the 2017 lesson."
+    },
+    {
+      "danceId": "ah-si",
+      "oldVideo": "oxGaIxNBpM4",
+      "newVideo": "y8XpuVkCnLc",
+      "reason": "2024 lesson with counts, hip bumps, easier jazz-box alternative, and all four walls. Public likes unavailable; indexed views 34,789. Teaching structure supported selection over the 2010 walkthrough."
+    },
+    {
+      "danceId": "come-dance-with-me",
+      "oldVideo": "8uFEWqgtGZg",
+      "newVideo": "icSzc71imGg",
+      "reason": "2023 full lesson with counts and practice across four walls. Instructor page confirms Jo Thompson Szymanski and Nancy Hays. Public likes unavailable; indexed views about 121,000."
+    }
+  ]
+}

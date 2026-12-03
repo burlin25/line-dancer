@@ -844,4 +844,26 @@ export const dances: Dance[] = [
     "color": "#9a7557",
     "image": "/images/dance-hall.png"
   },
+  {
+    "id": "lay-low",
+    "name": "Lay Low",
+    "choreographer": "Darren Bailey",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 4,
+    "song": "Lay Low",
+    "artist": "Josh Turner",
+    "description": "A relaxed country routine with cross shuffles, a kick ball cross, and sailor turns.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/QCR8LTV/lay-low",
+    "pdfUrl": "https://pcidf.org/sites/pcidf.org/files/stepsheets/LAY%20LOW%20de%20Darren%20Bailey%20-%20ENG%20-%20Source%20Copper%20Knob.pdf",
+    "videoId": "aTBdKD2YdUw",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Kick ball cross",
+      "Sailor turn"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png",
+    "notes": "Includes a restart on wall 4 and a tag. Follow the full step sheet for the sequence."
+  },
 ];

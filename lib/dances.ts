@@ -866,4 +866,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Includes a restart on wall 4 and a tag. Follow the full step sheet for the sequence."
   },
+  {
+    "id": "drinkaby",
+    "name": "Drinkaby",
+    "choreographer": "Rachael McEnaney-White",
+    "level": "Improver",
+    "counts": 48,
+    "walls": 4,
+    "song": "Drinkaby",
+    "artist": "Cole Swindell",
+    "description": "An east coast swing routine with a sixth-wall bridge.",
+    "sheetUrl": "https://rachael.dance/my-choreography/",
+    "pdfUrl": "https://www.rachael.dance/wp-content/uploads/2023/01/Drinkaby-1.pdf",
+    "videoId": "rotnczdBPoA",
+    "videoLabel": "Quick walkthrough · Rachael McEnaney-White",
+    "tags": [
+      "East coast swing",
+      "Bridge"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png",
+    "notes": "Start after 16 counts on vocals. On wall 6, dance counts 1–16, then continue from count 33. The linked free video is a recap; the choreographer offers a separate paid full teach."
+  },
 ];

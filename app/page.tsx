@@ -1,13 +1,12 @@
 "use client";
 
+import { CollectionBackup } from "./collection-backup";
+import { STORAGE_KEY, statuses, persistRestoredCollection, type Collection, type Progress, type Status } from "@/lib/collection-backup";
 import { SongRequest } from "./song-request";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Bookmark, Check, ChevronDown, Compass, ExternalLink, FileText, Footprints, Heart, Music2, Play, Printer, Search, Star, X } from "lucide-react";
 import { dances, type Dance } from "@/lib/dances";
 
-type Status = "Want to learn" | "Learning" | "I know it";
-type Progress = { status: Status; rating?: number; notes?: string };
-type Collection = Record<string, Progress>;
 const PAGE_SIZE = 24;
 
 function searchText(value: string) {
@@ -19,8 +18,6 @@ function searchText(value: string) {
     .trim();
 }
 
-const STORAGE_KEY = "line-dancer-collection-v1";
-const statuses: Status[] = ["Want to learn", "Learning", "I know it"];
 const ratingLabels = ["Easy breezy", "Getting comfortable", "A little tricky", "A good challenge", "Lots of practice"];
 
 function Boot({ className = "" }: { className?: string }) {
@@ -99,6 +96,7 @@ export default function Home() {
     <main className="main-content">
       <div className="library-heading"><div><p className="eyebrow">YOUR POCKET DANCE LIBRARY</p><h1>{page === "discover" ? "Find your next dance." : "Your dances, in one place."}</h1><p>{page === "discover" ? "Find a song. Learn the steps. Make it yours." : "Pick up where you left off, or revisit one you know."}</p></div>{page === "discover" && <SongRequest />}</div>
       <div className="library-summary" aria-label="Your dance library"><span><strong>{dances.length}</strong> dances to explore</span><span><strong>{knownCount}</strong> you know</span><span><strong>{savedCount - knownCount}</strong> to practice</span></div>
+      {page === "collection" && <CollectionBackup collection={collection} ready={ready} onRestore={next => { persistRestoredCollection(localStorage, next); setCollection(next); setStorageError(false); setQuery(""); setLevel("All levels"); setStatusFilter("All dances"); }}/>}
       <section className="dance-section">
         <div className="section-heading"><h2>{page === "discover" ? "Discover" : "My dances"}</h2><label className="sort-control"><span className="sr-only">Sort dances</span><select value={sort} onChange={e => setSort(e.target.value)}><option>Name A–Z</option><option>Recently added</option><option>Easiest first</option></select><ChevronDown size={14}/></label></div>
         <div className="filter-bar"><label className="search-field"><Search size={19}/><input placeholder="Search dances, songs, artists…" aria-label="Search dances, songs, artists" value={query} onChange={e=>setQuery(e.target.value)}/>{query && <button aria-label="Clear search" onClick={()=>setQuery("")}><X size={16}/></button>}</label><div className="level-filters" aria-label="Filter by difficulty">{["All levels","Beginner","Improver","Intermediate"].map(l=><button aria-pressed={level===l} key={l} className={level===l?"selected":""} onClick={()=>setLevel(l)}>{l}</button>)}</div></div>

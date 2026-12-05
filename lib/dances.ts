@@ -888,4 +888,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Start after 16 counts on vocals. On wall 6, dance counts 1–16, then continue from count 33. The linked free video is a recap; the choreographer offers a separate paid full teach."
   },
+  {
+    "id": "toes",
+    "name": "Toes",
+    "choreographer": "Rachael McEnaney",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Toes",
+    "artist": "Zac Brown Band",
+    "description": "A sunny country routine with lock steps, turns, and a relaxed groove.",
+    "sheetUrl": "https://www.linedance.com/dance/114535/toes",
+    "pdfUrl": "https://nvcwda.org/stepsheets/Toes.pdf",
+    "videoId": "AoeyQU9pRew",
+    "videoLabel": "Demo & teach · Crownhilldancer",
+    "tags": [
+      "Lock step",
+      "Pivot turn"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png",
+    "notes": "The linked archive sheet lists Beginner; other references classify this as Improver. Start after 60 counts, approximately 28 seconds, on the vocals."
+  },
 ];

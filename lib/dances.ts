@@ -910,4 +910,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "The linked archive sheet lists Beginner; other references classify this as Improver. Start after 60 counts, approximately 28 seconds, on the vocals."
   },
+  {
+    "id": "made-in-mexico",
+    "name": "Made In Mexico",
+    "choreographer": "Maddison Glover",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Made In Mexico",
+    "artist": "Neon Union",
+    "description": "A beginner country routine with side touches, lock steps, and a rumba box.",
+    "sheetUrl": "https://www.lassolinedance.se/o/2025/03/6746/",
+    "pdfUrl": "https://www.sitlinedancing.co.uk/assets/files/Made%20In%20Mexico.pdf",
+    "videoId": "gbZdQ1hVols",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Rumba box",
+      "Lock step"
+    ],
+    "color": "#9a7557",
+    "image": "/images/dance-hall.png",
+    "notes": "32-count intro. Restart after count 16 on walls 4 and 9, facing 3:00. See the sheet for the final-wall ending."
+  },
 ];

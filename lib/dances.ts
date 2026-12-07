@@ -932,4 +932,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "32-count intro. Restart after count 16 on walls 4 and 9, facing 3:00. See the sheet for the final-wall ending."
   },
+  {
+    "id": "glass-of-wine",
+    "name": "Glass of Wine",
+    "choreographer": "Malene Jakobsen",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Cry to Me",
+    "artist": "Kilotile",
+    "description": "An easygoing routine with heel swivels, claps, and a quarter-turn jazz box.",
+    "sheetUrl": "https://www.linedancerweb.com/dance.php?id=67920",
+    "pdfUrl": "https://www.natinlinedancing.co.za/Web%20Files/glass-of-wine.pdf",
+    "videoId": "5PtzzDK14xQ",
+    "videoLabel": "Dance & teach · Vivian Tu",
+    "tags": [
+      "Heel swivels",
+      "Jazz box"
+    ],
+    "color": "#886292",
+    "image": "/images/dance-hall.png",
+    "notes": "Published level: Absolute Beginner, grouped under Beginner. Start after 32 counts from the beat, about 22 seconds into the track. No tags or restarts."
+  },
 ];

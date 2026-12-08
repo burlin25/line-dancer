@@ -954,4 +954,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Published level: Absolute Beginner, grouped under Beginner. Start after 32 counts from the beat, about 22 seconds into the track. No tags or restarts."
   },
+  {
+    "id": "double-devil",
+    "name": "Double Devil",
+    "choreographer": "Chrystel Durand & Séverine Fillion",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 4,
+    "song": "Devil Don't Even Bother",
+    "artist": "Kane Brown",
+    "description": "A country two-step routine with heel swivels, lock steps, and paddle turns.",
+    "sheetUrl": "https://www.lillywest.fr/fichesdeschoregraphies/double-devil-",
+    "pdfUrl": "https://jolly-jumper.ch/files/folder.17/double-devil.pdf",
+    "videoId": "yuENF1HHeYE",
+    "videoLabel": "Detailed teach in French · Lilly West",
+    "tags": [
+      "Heel swivels",
+      "Paddle turn"
+    ],
+    "color": "#875640",
+    "image": "/images/dance-hall.png",
+    "notes": "Often published as High Beginner; the linked German printable sheet labels it Improver. Restart after count 16 on wall 2 facing 12:00 and after count 8 on wall 4 facing 9:00. The full intro includes 8 acoustic counts plus 16 strong beats; some sheets count only the latter."
+  },
 ];

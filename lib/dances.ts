@@ -976,4 +976,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Often published as High Beginner; the linked German printable sheet labels it Improver. Restart after count 16 on wall 2 facing 12:00 and after count 8 on wall 4 facing 9:00. The full intro includes 8 acoustic counts plus 16 strong beats; some sheets count only the latter."
   },
+  {
+    "id": "gypsy-queen",
+    "name": "Gypsy Queen",
+    "choreographer": "Hazel Pace",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 4,
+    "song": "Gypsy Queen",
+    "artist": "Chris Norman",
+    "description": "A flowing routine with mambo steps and turning shuffles.",
+    "sheetUrl": "https://pcidf.org/danse/gypsy-queen",
+    "pdfUrl": "https://pcidf.org/sites/pcidf.org/files/stepsheets/gypsy-queen-ID111199.pdf",
+    "videoId": "Atz7f1X4mQ0",
+    "videoLabel": "Teach / tutorial · Heel Toe Rodeo",
+    "tags": [
+      "Mambo",
+      "Turning shuffle"
+    ],
+    "color": "#69618b",
+    "image": "/images/dance-hall.png",
+    "notes": "Hazel Pace’s 2016 choreography, distinct from the Absolute Beginner dance of the same name. No tags or restarts. Follow the printable sheet for the final-wall ending."
+  },
 ];

@@ -998,4 +998,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Hazel Pace’s 2016 choreography, distinct from the Absolute Beginner dance of the same name. No tags or restarts. Follow the printable sheet for the final-wall ending."
   },
+  {
+    "id": "give-me-your-tempo",
+    "name": "Give Me Your Tempo",
+    "choreographer": "Nathan Gardiner",
+    "level": "Improver",
+    "counts": 32,
+    "walls": 2,
+    "song": "Tempo",
+    "artist": "Matteo Bocelli",
+    "description": "A pop routine combining Dorothy steps, heel switches, and a sailor heel.",
+    "sheetUrl": "https://www.linedancerweb.com/dance.php?id=67732",
+    "pdfUrl": "https://www.ncsb.ch/sites/default/files/fields/attached/give_me_your_tempo.pdf",
+    "videoId": "9EuE5LbOHmo",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Dorothy step",
+      "Sailor heel"
+    ],
+    "color": "#705e92",
+    "image": "/images/dance-hall.png",
+    "notes": "Start about 18 seconds in, on “Planning.” Add a 4-count rocking chair after walls 2 and 6; add the 6-count rocking chair and two walks after walls 3 and 7. Printable PDF is in French."
+  },
 ];

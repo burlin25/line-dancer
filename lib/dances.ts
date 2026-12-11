@@ -1020,4 +1020,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Start about 18 seconds in, on “Planning.” Add a 4-count rocking chair after walls 2 and 6; add the 6-count rocking chair and two walks after walls 3 and 7. Printable PDF is in French."
   },
+  {
+    "id": "heave-away",
+    "name": "Heave Away",
+    "choreographer": "Rob Fowler",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Heave Away",
+    "artist": "The Fables",
+    "description": "A lively starter routine with walking steps, kicks, and heel twists.",
+    "sheetUrl": "https://www.getinline.dance/dance/heave-away",
+    "pdfUrl": "https://www.rokamini-country.fr/wp-content/uploads/2023/10/heave-away.pdf",
+    "videoId": "lIQErfkuLcg",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Heel twists",
+      "Walk and kick"
+    ],
+    "color": "#4d7881",
+    "image": "/images/dance-hall.png",
+    "notes": "Rob Fowler’s September 2022 choreography; distinct from Gerard Murphy’s dance of the same name. Commonly classified Absolute Beginner, grouped under Beginner. Restart after count 8 on wall 3."
+  },
 ];

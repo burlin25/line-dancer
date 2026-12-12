@@ -1042,4 +1042,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Rob Fowler’s September 2022 choreography; distinct from Gerard Murphy’s dance of the same name. Commonly classified Absolute Beginner, grouped under Beginner. Restart after count 8 on wall 3."
   },
+  {
+    "id": "homecoming",
+    "name": "Homecoming",
+    "choreographer": "Lee Hamilton",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Homecoming",
+    "artist": "Don Louis",
+    "description": "A bright beginner dance with side shuffles, a heel grind, and a V step.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/QYLH7GJ/homecoming",
+    "pdfUrl": "https://www.ncsb.ch/sites/default/files/fields/attached/homecoming_0.pdf",
+    "videoId": "SIkXOaSmvGg",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Heel grind",
+      "V step"
+    ],
+    "color": "#677e5d",
+    "image": "/images/dance-hall.png",
+    "notes": "32-count intro, about 16 seconds. Lee Hamilton’s March 2024 choreography. Printable PDF is in French, with English section headings."
+  },
 ];

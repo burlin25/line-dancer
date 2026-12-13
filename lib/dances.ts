@@ -1064,4 +1064,48 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "32-count intro, about 16 seconds. Lee Hamilton’s March 2024 choreography. Printable PDF is in French, with English section headings."
   },
+  {
+    "id": "tippin-it-up",
+    "name": "Tippin’ It Up",
+    "choreographer": "Gary O’Reilly",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "Tippin’ It Up to Nancy",
+    "artist": "Sean Magee",
+    "description": "An upbeat Irish routine with rocking chairs, shuffles, and heel switches.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/85PPZMN/tippin-it-up",
+    "pdfUrl": "https://www.sitlinedancing.co.uk/assets/files/Tippin%27%20It%20Up.pdf",
+    "videoId": "t8oTzqptoyk",
+    "videoLabel": "Dance & teach · LineDanceDallas5",
+    "tags": [
+      "Rocking chair",
+      "Vaudeville"
+    ],
+    "color": "#55795b",
+    "image": "/images/dance-hall.png",
+    "notes": "Published level: High Beginner, grouped under Beginner. 16-count intro. Add the 6-count rocking chair and two stomps after walls 1, 4, 7 and 10. See sheet for the wall 14 ending."
+  },
+  {
+    "id": "ready-for-it-this-is-it",
+    "name": "Ready For It (This Is It)",
+    "choreographer": "Evan VanScoyk",
+    "level": "Improver",
+    "counts": 48,
+    "walls": 2,
+    "song": "This Is It",
+    "artist": "Oh The Larceny",
+    "description": "A playful routine with hops, freestyle shakes, sailor steps, and hip rolls.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/7XL7HM9/ready-for-it-this-is-it",
+    "pdfUrl": "https://tolyanimation.com/wp-content/uploads/2024/03/READY-FOR-IT-this-is-it.pdf",
+    "videoId": "B0oQSpaYHu4",
+    "videoLabel": "Demo & teach · Crownhilldancer",
+    "tags": [
+      "Sailor step",
+      "Hip roll"
+    ],
+    "color": "#775c84",
+    "image": "/images/dance-hall.png",
+    "notes": "Start on the lyrics after 16 counts. No tags or restarts. Freestyle shakes or swivels let you add your own style. Alternate song: Honky-Tonk by Josiah Siska."
+  },
 ];

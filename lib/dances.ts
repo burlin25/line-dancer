@@ -1108,4 +1108,26 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "Start on the lyrics after 16 counts. No tags or restarts. Freestyle shakes or swivels let you add your own style. Alternate song: Honky-Tonk by Josiah Siska."
   },
+  {
+    "id": "until-the-dawn",
+    "name": "Until the Dawn",
+    "choreographer": "Gary Lafferty",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 2,
+    "song": "Marvin Gaye",
+    "artist": "Charlie Puth",
+    "description": "A smooth beginner dance with forward shuffles, weaves, and a turning jazz box.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/JQ2QNJT/until-the-dawn",
+    "pdfUrl": "https://www.sitlinedancing.co.uk/assets/files/Until%20The%20Dawn.pdf",
+    "videoId": "ctXLRVfTwWw",
+    "videoLabel": "Step-by-step tutorial · Dancezing",
+    "tags": [
+      "Shuffle",
+      "Jazz box"
+    ],
+    "color": "#796486",
+    "image": "/images/dance-hall.png",
+    "notes": "32-count intro. Gary Lafferty’s June 2015 choreography is a 2-wall dance. No tags or restarts."
+  },
 ];

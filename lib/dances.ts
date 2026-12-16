@@ -1130,4 +1130,23 @@ export const dances: Dance[] = [
     "image": "/images/dance-hall.png",
     "notes": "32-count intro. Gary Lafferty’s June 2015 choreography is a 2-wall dance. No tags or restarts."
   },
+  {
+    "id": "a-bar-song",
+    "name": "A Bar Song",
+    "choreographer": "Laura Rittenhouse",
+    "level": "Beginner",
+    "counts": 32,
+    "walls": 4,
+    "song": "A Bar Song (Tipsy)",
+    "artist": "Shaboozey",
+    "description": "A modern beginner routine with forward and back sambas, diagonal claps, rambles, and a turning jazz box.",
+    "sheetUrl": "https://www.copperknob.co.uk/stepsheets/XP8FJLV/a-bar-song",
+    "pdfUrl": "https://www.copperknob.co.uk/stepsheets/XP8FJLV/a-bar-song/download/pdf",
+    "videoId": "bCSXOmcMGqk",
+    "videoLabel": "Step-by-step tutorial · Beginner Dance Tutorials",
+    "tags": ["Mambo", "Jazz box"],
+    "color": "#8a654b",
+    "image": "/images/dance-hall.png",
+    "notes": "Starts after 16 counts at the slower 81 BPM pace. Laura Rittenhouse’s July 2024 choreography. Includes a 2-count tag after wall 5."
+  },
 ];
